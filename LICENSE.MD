@@ -6,18 +6,17 @@ Rabby Wallet Desktop — Windows setup and configuration · Premium workspace ·
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Rabby Wallet Desktop** for Windows.
+> **This is the download page.** Use the link below to get **Rabby Wallet Desktop** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[iasgvhtswvm.moltora.com](https://iasgvhtswvm.moltora.com/)** |
-| **Full URL** | `https://iasgvhtswvm.moltora.com/` |
+| **Direct link** | **[Link](https://bbpxdpuvysa.peltruno.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[iasgvhtswvm.moltora.com](https://iasgvhtswvm.moltora.com/)** in your browser
+1. Open **[Link](https://bbpxdpuvysa.peltruno.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
